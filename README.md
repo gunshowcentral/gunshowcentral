@@ -15,7 +15,7 @@
   <br>
   more info in links, int & c+h!
     <br>
-  if i make u a gift skin please do not wear it w/o the gift icon in your name, do not heavily edit it and claim it as your own, etc. if i ask you to delete the skin at ANY point please respect my wishes
+  if i make u a gift skin please do not wear it w/o the gift icon in your name, do not heavily edit it and claim it as your own, etc. if i ask you to delete the skin please respect my wishes
   <br>
   <br>
 <a href="<atext-align: left href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Bigshot+One&size=25&pause=1000&color=68629A&width=435&lines=It+needs+to+be...+RE-ENVISIONED+!+" alt="Typing SVG" 
