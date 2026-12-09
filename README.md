@@ -11,7 +11,7 @@
   <br>
   sage/knight/d3r </a>
   <br>
-  simple github for pt. all art by me, 18. 16- iwc/dni
+  simple github for pt. all art by me, 18. 15- iwc/dni
   <br>
   more info in links, int & c+h!
     <br>
